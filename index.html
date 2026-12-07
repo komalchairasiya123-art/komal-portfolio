@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komal Chaurasiya | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f4ed;
+      color: #40372f;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #f8f4ed;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: bold;
+      color: #75583e;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      color: #40372f;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #a07852;
+    }
+
+    .hero {
+      min-height: 580px;
+      padding: 70px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+      flex-wrap: wrap;
+      background: #eee5d8;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .small-heading {
+      letter-spacing: 3px;
+      color: #92785e;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 8vw, 65px);
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #756b61;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #75583e;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+
+    .photo {
+      width: 260px;
+      height: 320px;
+      border-radius: 140px 140px 20px 20px;
+      object-fit: cover;
+      background: #dfd1bf;
+      border: 5px solid #fffaf4;
+    }
+
+    section {
+      padding: 75px 7%;
+    }
+
+    .about {
+      background: #eee5d8;
+    }
+
+    .section-label {
+      font-size: 14px;
+      color: #92785e;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(36px, 7vw, 54px);
+      margin: 10px 0 35px;
+    }
+
+    .about p {
+      font-size: 19px;
+      color: #756b61;
+      max-width: 850px;
+      line-height: 2;
+    }
+
+    .card {
+      background: #fffdf9;
+      border: 1px solid #e2d8ca;
+      border-radius: 22px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 20px rgba(80, 60, 40, 0.04);
+    }
+
+    .card h3 {
+      font-family: Georgia, serif;
+      font-size: 27px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #756b61;
+      margin: 5px 0;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #eee5d8;
+      color: #5d4937;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 15px;
+    }
+
+    .contact {
+      background: #eee5d8;
+    }
+
+    .contact a {
+      color: #75583e;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #75583e;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        text-align: center;
+        justify-content: center;
+      }
+
+      .photo {
+        width: 220px;
+        height: 270px;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Komal.</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <div class="hero-content">
+      <div class="small-heading">WELCOME TO MY PORTFOLIO</div>
+      <h1>Hello, I'm<br>Komal Chaurasiya</h1>
+      <p>B.Com Student | Aspiring Digital Marketer | Creative Learner</p>
+      <a class="btn" href="#about">Discover More</a>
+    </div>
+
+    <!-- Add your photo later with the filename komal.jpg -->
+    <img class="photo" src="komal.jpg" alt="Komal Chaurasiya">
+  </div>
+
+  <section class="about" id="about">
+    <div class="section-label">GET TO KNOW ME</div>
+    <h2>About Me</h2>
+
+    <p>
+      I am Komal Chaurasiya, a B.Com student interested in Digital
+      Marketing and Web Development. I enjoy learning new skills,
+      exploring creativity and improving my professional knowledge.
+      My goal is to build a successful career through continuous
+      learning and hard work.
+    </p>
+  </section>
+
+  <section id="education">
+    <div class="section-label">MY BACKGROUND</div>
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>B.Com</h3>
+      <p>Non-Collegiate Women's Education Board (NCWEB)</p>
+      <p>University of Delhi</p>
+      <p>Currently Pursuing</p>
+    </div>
+
+    <div class="card">
+      <h3>Class XII</h3>
+      <p>Laxmi Devi Jain Girls Senior Secondary School</p>
+      <p>CBSE Board</p>
+    </div>
+
+    <div class="card">
+      <h3>Class X</h3>
+      <p>Laxmi Devi Jain Girls Senior Secondary School</p>
+      <p>CBSE Board</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-label">WHAT I CAN DO</div>
+    <h2>My Skills</h2>
+
+    <div class="skills-list">
+      <span class="skill">Digital Marketing</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript - Learning</span>
+      <span class="skill">MS Office</span>
+      <span class="skill">Tally</span>
+      <span class="skill">Basic Computer</span>
+      <span class="skill">Communication</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-label">MY WORK</div>
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        A personal portfolio website created using HTML and CSS
+        to showcase my education, skills and professional interests.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Learning Projects</h3>
+      <p>
+        Exploring Digital Marketing and Web Development through
+        continuous learning and practice.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-label">LET'S CONNECT</div>
+    <h2>Contact Me</h2>
+
+    <div class="card">
+      <h3>Komal Chaurasiya</h3>
+      <p>Location: Delhi, India</p>
+      <p>Email: Add your email address here</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Komal Chaurasiya | Personal Portfolio</p>
+  </footer>
+
+</body>
+  </html>
